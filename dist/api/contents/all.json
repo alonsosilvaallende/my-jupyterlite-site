@@ -1,0 +1,29 @@
+{
+  "content": [
+    {
+      "content": null,
+      "created": "2026-02-19T15:31:03.170967Z",
+      "format": null,
+      "hash": null,
+      "hash_algorithm": null,
+      "last_modified": "2026-02-19T15:28:00.546960Z",
+      "mimetype": null,
+      "name": "hello.ipynb",
+      "path": "hello.ipynb",
+      "size": 322,
+      "type": "notebook",
+      "writable": true
+    }
+  ],
+  "created": "2026-02-19T15:31:03.170967Z",
+  "format": "json",
+  "hash": null,
+  "hash_algorithm": null,
+  "last_modified": "2026-02-19T15:31:03.170967Z",
+  "mimetype": null,
+  "name": "",
+  "path": "",
+  "size": null,
+  "type": "directory",
+  "writable": true
+}
